@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProtectorPak — Protector Stamp Checker (UX Concept)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">P</span> ProtectorPak</div>
+  <p class="tagline">Rs 9,200 official. Agents quote Rs 85,000. — Protector stamp &amp; agent checker for Pakistan</p>
+  <p class="sample-note">SAMPLE DATA — every person, date and agent quote shown here is invented for this UX concept demo. Official fees are grounded (BEOE fee structure, checked 14 Dec 2026) but this is an unofficial concept: confirm fees on beoe.gov.pk before paying anyone.</p>
+</header>
+
+<nav class="tabs" aria-label="ProtectorPak sections">
+  <button id="tab-fee" class="tab-btn active" data-tab="fee">Fee</button>
+  <button id="tab-verify" class="tab-btn" data-tab="verify">Verify</button>
+  <button id="tab-tracker" class="tab-btn" data-tab="tracker">Tracker</button>
+  <button id="tab-spotter" class="tab-btn" data-tab="spotter">Spotter</button>
+</nav>
+
+<main>
+  <section class="card" id="section-fee">
+    <p class="eyebrow">FEE CHECKER — OFFICIAL TOTAL VS AGENT QUOTE · SAMPLE</p>
+    <h2>Rs 9,200 official. Agents quote Rs 85,000.</h2>
+    <p class="hint">December 2026 — January Gulf hiring is starting: Saudi, UAE and Qatar jobs, one flight away. Before flying, every Pakistani worker needs Protector of Emigrants (BEOE) clearance. Pick your route, enter what an agent quoted you, and see the official total line by line.</p>
+    <div class="verify-row">
+      <label>Your route
+        <select id="fee-route"></select>
+      </label>
+      <label>Agent quote (Rs)
+        <input id="fee-quote" type="number" min="0" step="500" value="85000">
+      </label>
+      <button id="fee-btn">Check the fee</button>
+    </div>
+    <div id="fee-result"></div>
+    <p id="fee-summary" class="hint"></p>
+    <div class="alert ok"><strong>NAVEED AKHTAR, 29, GUJRANWALA — DIRECT ROUTE</strong><p>Electrician job in Riyadh, found through his brother. A local agent quoted Rs 85,000 for "protector + file" (sample quote). Official direct total is Rs 9,200 — he saves Rs 75,800. Even through a licensed OEP the total is Rs 22,200, still Rs 62,800 less than the quote. Processing case: Rs 13,200. The Rs 2,500 State Life insurance inside the fee carries Rs 1,000,000 life cover for 5 years.</p></div>
+    <div class="alert warn"><strong>E-PROTECTOR, CASHLESS</strong><p>e-Protector has been online for direct emigrants since Jan 2024 (beoe.gov.pk) — no office visit. NBP Raast QR cashless payment since July 2026: pay cashless, keep the receipt, never cash with no record.</p></div>
+  </section>
+
+  <section class="card" id="section-verify" style="display:none">
+    <p class="eyebrow">VERIFY — LICENCE + PERMISSION · FREE ON BEOE.GOV.PK</p>
+    <h2>Licensed agent? Or fake job?</h2>
+    <p class="hint">Two numbers, both free to check on beoe.gov.pk: the OEP licence number (e.g. 3555/RWP) and the BEOE permission number for this exact job. Name, status (Valid) and address must match; permission must name the same agency, country and trade. Answer honestly — red flags override every green tick.</p>
+    <div id="verify-list"></div>
+    <div class="verify-row">
+      <button id="verify-btn">Verify this agent</button>
+    </div>
+    <div id="verify-result"></div>
+    <h3>Before you pay — 6 checks</h3>
+    <div id="checklist-list"></div>
+    <p id="checklist-progress"></p>
+    <div class="alert risk"><strong>REPORT FAKE AGENTS</strong><p>FIA helpline 1991 and complaint.fia.gov.pk for fake agents; BEOE for problems with a licensed promoter. A travel agency selling a work visa has no authority — and a job on a visit visa is illegal in the Gulf.</p></div>
+  </section>
+
+  <section class="card" id="section-tracker" style="display:none">
+    <p class="eyebrow">TRACKER — MY PROTECTOR FILE · SAMPLE</p>
+    <h2>My file. Step by step.</h2>
+    <p class="hint">Naveed's sample file on the direct route: job offer, e-Protector online, Rs 9,200 paid cashless, stamp next. Sample dates and statuses — a tracker, not a promise.</p>
+    <div id="tracker-list"></div>
+    <p id="tracker-summary" class="hint"></p>
+    <div class="alert warn"><strong>YOUR PASSPORT STAYS WITH YOU</strong><p>An agent who keeps your passport is a red flag, not a process step. Medical or file charges demanded before licence and permission are verified are another.</p></div>
+  </section>
+
+  <section class="card" id="section-spotter" style="display:none">
+    <p class="eyebrow">SPOTTER — 8 TRAPS · PROTECTOR QUIZ</p>
+    <h2>Spot the trap. Before you pay.</h2>
+    <p class="hint">Eight statements. Call each one true or false, then check your score. 8 of 8 means you know the traps before the first payment.</p>
+    <div id="quiz-list"></div>
+    <div class="verify-row">
+      <button id="quiz-btn">Check my score</button>
+    </div>
+    <div id="quiz-result"></div>
+    <h3>All 8 traps</h3>
+    <div id="flags-list"></div>
+    <h3>Know the official route</h3>
+    <div id="facts-strip"></div>
+    <div class="alert ok"><strong>CHECK FIRST. PAY LATER.</strong><p>Licence number, permission number, official fee, cashless receipt. Report fake agents on FIA helpline 1991.</p></div>
+  </section>
+
+  <button id="reset-demo" class="secondary">Reset demo data</button>
+</main>
+
+<footer>
+  <p>ProtectorPak is an unofficial UX concept by Muhammad Abbas Khan — not affiliated with BEOE, OPF, OEC or any agent. All people, dates and the Rs 85,000 quote are sample data. Confirm current fees and verify licences on beoe.gov.pk.</p>
+  <p>Available for new projects: abbasmomand98@gmail.com</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
