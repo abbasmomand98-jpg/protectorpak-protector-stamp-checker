@@ -6,7 +6,7 @@ ProtectorPak is a protector stamp and agent checker for Pakistan. December 2026 
 
 **Live demo:** https://abbasmomand98-jpg.github.io/protectorpak-protector-stamp-checker/
 **Code:** https://github.com/abbasmomand98-jpg/protectorpak-protector-stamp-checker
-**Case study:** https://www.behance.net/gallery/000000000/ProtectorPak-Protector-Stamp-Checker-(UX-Concept)
+**Case study:** https://www.behance.net/gallery/259919497/ProtectorPak-Protector-Stamp-Checker-(UX-Concept)
 
 ## The sample story
 
